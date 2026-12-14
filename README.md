@@ -10,6 +10,7 @@
 - 🦀 Rust developer, also writing Go / Python / TypeScript
 - ☁️ Learning **AI Infra** — lately playing with agent sandboxes and eval benches
 - 📝 I write at [**silente.dev**](https://silente.dev) (older posts also on [note.silente.dev](https://note.silente.dev))
+- 📷 in [**SharkCruise**](https://cruise.silente.dev/)
 - 🎀 ACGN & games lover
 
 ## 📮 Contact Me
